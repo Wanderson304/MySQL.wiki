@@ -5,7 +5,7 @@ OCA
 
 Prova 1Z0-870 – MySQL 5 Certified Associate Exam<br>
 
-Avançar nas demais certificações caso consiga uma vaga na área como DBA Oracle Junior.<br>
+Avançar nas demais certificações caso consiga uma vaga na área como DBA MySQL Junior.<br>
 ====================================================================== <br>
 
 OCP
